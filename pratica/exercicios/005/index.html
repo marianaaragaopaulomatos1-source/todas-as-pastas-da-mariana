@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-pb">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login-controle de gasyos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form>
+        <div>
+        <div><label>Email</label></div>
+        <input type="email"name"email" id="email" onchange="ValidateFields()" placeholder="seu@email.com"/>
+        </div>
+        <div>
+       <div> <label>senha</label></div>
+         <input type="password"name"password" placeholder="senha"/>
+         </div> 
+         <div>
+         <button type="button"class="clear"id="" disabled="true">recuperar senha</button>
+         </div>
+         <div>
+        <button type="button " class="solid" disabled="true">Entrar</button>
+        </div>
+        <div>
+        <button type="button">resgistrar</button>
+        </div>
+    </form>
+</body>
+<script>
+    function validateFields(){
+const email = document.getElementBYId("email").value;
+if(!email) {
+    document.getElementById('recover-passwword-button').disabled=true;
+   
+    }else {
+        
+    }
+
+    </script>
+</html>

@@ -1,0 +1,3110 @@
+
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="utf-8">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#e2dcc5">
+
+    <link rel="canonical" href="https://openlibrary.org/" />
+
+    <link rel="preconnect" href="https://athena.archive.org">
+    <link rel="preconnect" href="https://apollo.archive.org">
+    
+    <link rel="search" type="application/opensearchdescription+xml" title="Open Library" href="/static/opensearch.xml">
+    <link rel="manifest" href="/static/manifest.json">
+
+    <link href="/static/images/openlibrary-128x128.png" rel="apple-touch-icon" />
+    <link href="/static/images/openlibrary-152x152.png" rel="apple-touch-icon" sizes="152x152" />
+    <link href="/static/images/openlibrary-167x167.png" rel="apple-touch-icon" sizes="167x167" />
+    <link href="/static/images/openlibrary-180x180.png" rel="apple-touch-icon" sizes="180x180" />
+    <link href="/static/images/openlibrary-192x192.png" rel="icon" sizes="192x192" />
+    <link href="/static/images/openlibrary-128x128.png" rel="icon" sizes="128x128" />
+    
+    <link href="/static/build/css/tokens.css?v=aaccf3c08037b46cce786c99aeb25bdf" rel="stylesheet" type="text/css" />
+    <link href="/static/build/css/ol-components.css?v=0835436dfd5a87e14ec916e07124bef4" rel="stylesheet" type="text/css" />
+    <link href="/static/build/css/page-home.css?v=faf7e8dc2e019527b15d3489a34d4a88" rel="stylesheet" type="text/css" />
+
+    <noscript>
+      <style>
+        /* Don't hide content with clamp if no js to show more/less */
+        .clamp {
+          -webkit-line-clamp: unset !important;
+        }
+
+        /* @width-breakpoint-tablet media query: */
+        @media only screen and (min-width: 768px) {
+          /* Sticky navbar to top of screen if compact title cannot be stickied */
+          .work-menu {
+            top: 0 !important;
+          }
+        }
+      </style>
+    </noscript>
+
+    <script>
+      window.OL_EXPERIMENTS = {};
+    </script>
+
+ <script>
+ // Dimension 1 (visit-scoped): "Days Since Registration" — ID must match Matomo admin config (issue #12144)
+ var _paq = window._paq = window._paq || [];
+ _paq.push(['setCustomDimension', 1, "visitor"]);
+ 
+ var _mtm = window._mtm = window._mtm || [];
+ _mtm.push({'mtm.startTime': (new Date().getTime()), 'event': 'mtm.Start'});
+ (function() {
+   var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+   g.async=true; g.src='https://apollo.archive.org/js/container_7cLc1b4U.js'; s.parentNode.insertBefore(g,s);
+ })();
+ 
+/* @licstart  The following is the entire license notice for the
+ * JavaScript code in this page served from openlibrary.org.
+ *
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU Affero General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU Affero General Public License for more details.
+ *
+ * You should have received a copy of the GNU Affero General Public License
+ * along with this program.  If not, see <http://www.gnu.org/licenses/>.
+ *
+ * @licend  The above is the entire license notice
+ * for the JavaScript code in this page.
+ */
+  </script>
+
+    <meta name="google-site-verification" content="KrqcZD4l5BLNVyjzSi2sjZBiwgmkJ1W7n6w7ThD7A74" />
+    <meta name="google-site-verification" content="vtXGm8q3UgP-f6qXTvQBo85uh3nmIYIotVqqdJDpyz4" />
+    
+    <meta name="google-site-verification" content="XYOJ9Uj0MBr6wk7kj1IkttXrqY-bbRstFMADTfEt354" />
+    
+    <meta name="msvalidate.01" content="8BEBECBEF537077737975A49D55B857D" />
+
+    <meta name="description" content="Open Library é um catálogo bibliotecario aberto e editável, que cria uma página web para cada livro publicado. Leia, pegue emprestado e descubra mais de 3M de livros de forma gratuita." />
+    
+    <title>Bem-vindo a Open Library | Open Library</title>
+
+</head>
+
+
+
+
+<body class="" >
+  <script>
+      // Provide a signal that JS will load
+      document.body.className += ' client-js';
+  </script>
+  <span id="top"></span>
+  <div id="offline-info">Parece que você está desconectado.</div>
+  
+  
+  
+
+
+
+
+
+<div id="donato"></div>
+<script src="/cdn/archive.org/donate.js" data-platform="ol"></script>
+
+
+
+<div id="topNotice">
+  <div class="page-banner page-banner-black page-banner-center">
+    <div class="iaBar">
+        <a class="iaLogo" href="https://archive.org"><img alt="Internet Archive logo" src="/static/images/ia-logo.svg" width="160"></a>
+        
+        <a class="ghost-btn iabar-mobile" href="https://archive.org/donate/?platform=ol&origin=olwww-TopNavDonateButton" data-ol-link-track="IABar|DonateButton">Doar <span class="heart" aria-hidden="true">♥</span></a>
+        <div class="language-component header-dropdown iabar-mobile">
+        <details>
+          <summary>
+            <span>Português (pt)</span>
+            <img class="translate-icon" src="/static/images/language-icon.svg" title="Mudar idioma do site" alt="Mudar idioma do site"/>
+          </summary>
+          <div class="language-dropdown-component">
+            
+<ul class="locale-options dropdown-menu">
+  <li><a href="#" lang="ar" data-lang-id="ar" title="Árabe">العربية (ar)</a></li> 
+  <li><a href="#" lang="cs" data-lang-id="cs" title="Checo">Čeština (cs)</a></li> 
+  <li><a href="#" lang="de" data-lang-id="de" title="Alemão">Deutsch (de)</a></li> 
+  <li><a href="#" lang="en" data-lang-id="en" title="Inglês">English (en)</a></li> 
+  <li><a href="#" lang="es" data-lang-id="es" title="Espanhol">Español (es)</a></li> 
+  <li><a href="#" lang="fr" data-lang-id="fr" title="Francês">Français (fr)</a></li> 
+  <li><a href="#" lang="hi" data-lang-id="hi" title="Hindi">हिंदी (hi)</a></li> 
+  <li><a href="#" lang="hr" data-lang-id="hr" title="Croata">Hrvatski (hr)</a></li> 
+  <li><a href="#" lang="it" data-lang-id="it" title="Italiano">Italiano (it)</a></li> 
+  <li><a href="#" lang="pt" data-lang-id="pt" title="Português">Português (pt)</a></li> 
+  <li><a href="#" lang="ro" data-lang-id="ro" title="Romanian">Română (ro)</a></li> 
+  <li><a href="#" lang="sc" data-lang-id="sc" title="Sardo">Sardu (sc)</a></li> 
+  <li><a href="#" lang="te" data-lang-id="te" title="Telugu">తెలుగు (te)</a></li> 
+  <li><a href="#" lang="uk" data-lang-id="uk" title="Ucraniano">Українська (uk)</a></li> 
+  <li><a href="#" lang="zh" data-lang-id="zh" title="Chinês">中文 (zh)</a></li> 
+  <li><a href="#" lang="tl" data-lang-id="tl" title="Filipino">Filipino (tl)</a></li> 
+</ul>
+
+          </div>
+        </details>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <header id="header-bar" class="header-bar">
+
+
+
+  <div class="logo-component">
+    <a href="/" title="A Open Library do Internet Archive: Uma página para cada livro">
+      <div class="logo-txt">
+        <img class="logo-icon" src="/static/images/openlibrary-logo-tighter.svg"
+          width="189" height="47"
+          alt="Logo da Open Library"/>
+      </div>
+    </a>
+    
+    <a
+      href="/?show_page_status=1"
+      style="color:transparent;position:absolute;pointer-events:none;"
+      tabindex="-1"
+      aria-hidden="true"
+    >Page Status</a>
+  </div>
+
+
+  <ul class="navigation-component">
+    <li>
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="mybooks-component header-dropdown">
+  <a href="/account/books" data-ol-link-track=MainNav|MyBooks>Meus livros</a>
+</div>
+</li>
+    <li>
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="browse-component header-dropdown">
+  <details>
+    <summary >
+      Explorar
+      <span class="shift">Menu</span>
+      
+      <img class="down-arrow" aria-hidden="true" src="/static/images/down-arrow.png" alt="" role="presentation" width="7" height="4">
+    </summary>
+    <div
+    class="browse-dropdown-component navigation-dropdown-component"
+    >
+      <ul class="dropdown-menu browse-dropdown-menu">
+        <li>
+        <a href="/subjects" data-ol-link-track=MainNav|Subjects>
+          Assuntos
+        </a>
+        </li>
+        <li>
+        <a href="/trending" data-ol-link-track=MainNav|Trending>
+          Trending
+        </a>
+        </li>
+        <li>
+        <a href="/explore" data-ol-link-track=MainNav|Explore>
+          Explorador de biblioteca
+        </a>
+        </li>
+        <li>
+        <a href="/lists" data-ol-link-track=MainNav|Lists>
+          Listas
+        </a>
+        </li>
+        <li>
+        <a href="/collections" data-ol-link-track=MainNav|Collections>
+          Coleções
+        </a>
+        </li>
+        <li>
+        <a href="/k-12" data-ol-link-track=MainNav|K12Library>
+          Biblioteca de estudantes K-12
+        </a>
+        </li>
+        <li>
+        <a href="/booktalks" data-ol-link-track=MainNav|BookTalks>
+          Book Talks
+        </a>
+        </li>
+        <li>
+        <a href="/random" data-ol-link-track=MainNav|RandomBook>
+          Livro aleatório
+        </a>
+        </li>
+        <li>
+        <a href="/advancedsearch" data-ol-link-track=MainNav|AdvancedSearch>
+          Busca avançada
+        </a>
+        </li>
+      </ul>
+    </div>
+  </details>
+</div>
+</li>
+  </ul>
+
+  <div class="search-component">
+    <div class="search-bar-component">
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <button type="button" class="search-bar-trigger" aria-haspopup="dialog" aria-label="Buscar" data-i18n="
+
+
+
+
+{&quot;all&quot;: {&quot;label&quot;: &quot;All books&quot;}, &quot;readable&quot;: {&quot;label&quot;: &quot;Readable Only&quot;}, &quot;open&quot;: {&quot;label&quot;: &quot;Free to read now&quot;}, &quot;borrowable&quot;: {&quot;label&quot;: &quot;Borrow online&quot;}}
+" data-i18n-ui="
+
+
+
+
+
+
+
+{&quot;dialogAria&quot;: &quot;Search Open Library&quot;, &quot;inputPlaceholder&quot;: &quot;Search books and authors\u2026&quot;, &quot;inputAria&quot;: &quot;Buscar&quot;, &quot;closeAria&quot;: &quot;Close search&quot;, &quot;clearAria&quot;: &quot;Clear search&quot;, &quot;seeAll&quot;: &quot;See all results&quot;, &quot;seeAllOne&quot;: &quot;See all %s result&quot;, &quot;seeAllMany&quot;: &quot;See all %s results&quot;, &quot;clearAll&quot;: &quot;Clear all&quot;, &quot;filtersAria&quot;: &quot;Search filters&quot;, &quot;availabilityLabel&quot;: &quot;Disponibilidade&quot;, &quot;languageLabel&quot;: &quot;Idioma&quot;, &quot;languagePlaceholder&quot;: &quot;Search languages\u2026&quot;, &quot;languageHeading&quot;: &quot;Idiomas&quot;, &quot;searching&quot;: &quot;Searching\u2026&quot;, &quot;noResults&quot;: &quot;No results found&quot;, &quot;resultsAnnounce&quot;: &quot;Showing %s of %s results&quot;, &quot;topResults&quot;: &quot;Top results&quot;, &quot;untitled&quot;: &quot;Untitled&quot;, &quot;authorLabel&quot;: &quot;Autor&quot;, &quot;accessReadable&quot;: &quot;Readable&quot;, &quot;inLanguage&quot;: &quot;In %s&quot;, &quot;recentSearches&quot;: &quot;Recent searches&quot;, &quot;removeRecent&quot;: &quot;Remove \&quot;%s\&quot; from recent searches&quot;}
+" data-search-lang="pt" data-print-disabled="false">
+        <span class="search-bar-trigger__label">Buscar</span>
+        <span class="search-bar-trigger__icon" aria-hidden="true"></span>
+      </button>
+    </div>
+    
+    
+    <a
+      id="barcode_scanner_link"
+      class="search-by-barcode"
+      aria-label="Search by barcode"
+      title="Search by barcode"
+      href="/barcodescanner?returnTo=/isbn/$$$"
+    >
+      <img src="/static/images/icons/barcode_scanner.svg" alt="" width="22" height="22"/>
+    </a>
+  </div>
+
+  <ul class="auth-component">
+    <li class="hide-me">
+      <a class="btn"
+         href="/account/login">Log In</a></li>
+    <li><a class="btn primary" href="/account/create">Registre-se</a></li>
+  </ul>
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="hamburger-component header-dropdown">
+  <details>
+    <summary data-ol-link-track="HeaderBar|Hamburger">
+      <img class="hamburger__icon" src="/static/images/hamburger-icon.svg" alt="additional options menu"/>
+      <img class="down-arrow" aria-hidden="true" src="/static/images/down-arrow.png" alt="" role="presentation" width="7" height="4">
+    </summary>
+    <div class="mask-menu"></div>
+    <div
+    class="app-drawer"
+    >
+      <ul class="dropdown-menu hamburger-dropdown-menu">
+        <li class="subsection">
+          Minha Open Library
+        </li>
+        <li class="login-links">
+          <a class="login-links__secondary" href="/account/login">Log In</a>
+          <a class="login-links__primary" href="/account/create">Registre-se</a>
+        </li>
+        <li class="subsection">
+          Explorar
+        </li>
+        <li>
+        <a href="/subjects" data-ol-link-track=Hamburger|Subjects>
+          Assuntos
+        </a>
+        </li>
+        <li>
+        <a href="/trending" data-ol-link-track=Hamburger|Trending>
+          Trending
+        </a>
+        </li>
+        <li>
+        <a href="/explore" data-ol-link-track=Hamburger|Explore>
+          Explorador de biblioteca
+        </a>
+        </li>
+        <li>
+        <a href="/lists" data-ol-link-track=Hamburger|Lists>
+          Listas
+        </a>
+        </li>
+        <li>
+        <a href="/collections" data-ol-link-track=Hamburger|Collections>
+          Coleções
+        </a>
+        </li>
+        <li>
+        <a href="/k-12" data-ol-link-track=Hamburger|K12Library>
+          Biblioteca de estudantes K-12
+        </a>
+        </li>
+        <li>
+        <a href="/booktalks" data-ol-link-track=Hamburger|BookTalks>
+          Book Talks
+        </a>
+        </li>
+        <li>
+        <a href="/random" data-ol-link-track=Hamburger|RandomBook>
+          Livro aleatório
+        </a>
+        </li>
+        <li>
+        <a href="/advancedsearch" data-ol-link-track=Hamburger|AdvancedSearch>
+          Busca avançada
+        </a>
+        </li>
+        <li class="subsection">
+          Contribute
+        </li>
+        <li>
+        <a href="/books/add" data-ol-link-track=Hamburger|AddBook>
+          Adicionar um livro
+        </a>
+        </li>
+        <li>
+        <a href="/recentchanges" data-ol-link-track=Hamburger|RecentEdits>
+          Edições recentes da comunidade
+        </a>
+        </li>
+        <li class="subsection">
+          Resources
+        </li>
+        <li>
+        <a href="/help" data-ol-link-track=Hamburger|Help>
+          Ajuda e suporte
+        </a>
+        </li>
+        <li>
+        <a href="/developers" data-ol-link-track=Hamburger|DevelopersHelp>
+          Central de desenvolvedor
+        </a>
+        </li>
+        <li>
+        <a href="/librarians" data-ol-link-track=Hamburger|LibrariansHelp>
+          Librarians Portal
+        </a>
+        </li>
+      </ul>
+    </div>
+  </details>
+</div>
+
+
+</header>
+<header class="header-bar mobile">
+  <ul class="navigation-component mobile">
+    <li>
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="mybooks-component header-dropdown">
+  <a href="/account/books" data-ol-link-track=MainNav|MyBooks>Meus livros</a>
+</div>
+</li>
+    <li>
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="browse-component header-dropdown">
+  <details>
+    <summary >
+      Explorar
+      <span class="shift">Menu</span>
+      
+      <img class="down-arrow" aria-hidden="true" src="/static/images/down-arrow.png" alt="" role="presentation" width="7" height="4">
+    </summary>
+    <div
+    class="browse-dropdown-component navigation-dropdown-component"
+    >
+      <ul class="dropdown-menu browse-dropdown-menu">
+        <li>
+        <a href="/subjects" data-ol-link-track=MainNav|Subjects>
+          Assuntos
+        </a>
+        </li>
+        <li>
+        <a href="/trending" data-ol-link-track=MainNav|Trending>
+          Trending
+        </a>
+        </li>
+        <li>
+        <a href="/explore" data-ol-link-track=MainNav|Explore>
+          Explorador de biblioteca
+        </a>
+        </li>
+        <li>
+        <a href="/lists" data-ol-link-track=MainNav|Lists>
+          Listas
+        </a>
+        </li>
+        <li>
+        <a href="/collections" data-ol-link-track=MainNav|Collections>
+          Coleções
+        </a>
+        </li>
+        <li>
+        <a href="/k-12" data-ol-link-track=MainNav|K12Library>
+          Biblioteca de estudantes K-12
+        </a>
+        </li>
+        <li>
+        <a href="/booktalks" data-ol-link-track=MainNav|BookTalks>
+          Book Talks
+        </a>
+        </li>
+        <li>
+        <a href="/random" data-ol-link-track=MainNav|RandomBook>
+          Livro aleatório
+        </a>
+        </li>
+        <li>
+        <a href="/advancedsearch" data-ol-link-track=MainNav|AdvancedSearch>
+          Busca avançada
+        </a>
+        </li>
+      </ul>
+    </div>
+  </details>
+</div>
+</li>
+  </ul>
+</header>
+
+  
+  <main id="test-body-mobile">
+    
+    <div class="flash-messages">
+    </div>
+    
+    
+    
+    
+
+
+
+
+
+
+
+
+<div id="contentBody">
+
+  
+
+
+<div class="hidden">
+  <div id="bookPreview">
+    <div class="book-preview">
+      <div class="floaterHead">
+        <h2>Pré-visualizar livro</h2>
+        <a class="dialog--close" data-key="book_preview">&times;<span class="shift">Fechar</span></a>
+      </div>
+      <div>
+        <iframe style="width:100%; height:515px"></iframe>
+        <p class="learn-more">
+          <a data-key="book_preview_learn_more"
+           data-ol-link-track="book_preview_learn_more">
+          </a>
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+  <div class="carousel-section">
+  <div class="carousel-section-header">
+    <h2 class="home-h2">Bem-vindo a Open Library</h2>
+  </div>
+
+  <div class="carousel-container">
+    <div
+      class="carousel carousel--progressively-enhanced"
+      data-config="{&quot;carouselKey&quot;: &quot;welcome&quot;, &quot;booksPerBreakpoint&quot;: [3, 2, 2, 1, 1]}"
+    >
+      
+
+
+
+
+
+
+
+
+
+
+<div class="carousel__item tutorial__item">
+  <a
+    href="/help/faq/borrow"
+    tabindex="0"
+    data-ol-link-track=&quot;OnboardingCarouselClick|Read&quot;
+  >
+    <img src="/static/images/onboarding/read.png"
+      alt=""
+      
+      
+    >
+    <div class="card__text">
+      <p>Leia Livros Gratuitos da Biblioteca Online</p>
+      <p class="small">Milhões de livros estão disponíveis por meio do Empréstimo Digital Controlado</p>
+    </div>
+  </a>
+</div>
+
+
+      
+
+
+
+
+
+
+
+
+
+
+<div class="carousel__item tutorial__item">
+  <a
+    href="/help/faq/yearly-reading-goals"
+    tabindex="0"
+    data-ol-link-track=&quot;OnboardingCarouselClick|YearlyReadingGoals&quot;
+  >
+    <img src="/static/images/onboarding/reading_goal.svg"
+      alt=""
+      
+      
+      data-attribution="Calendar by Oksana Latysheva from the Noun Project"
+    >
+    <div class="card__text">
+      <p>Set a Yearly Reading Goal</p>
+      <p class="small">Saiba como definir uma meta de leitura anual e acompanhar o que você lê</p>
+    </div>
+  </a>
+</div>
+
+
+      
+
+
+
+
+
+
+
+
+
+
+<div class="carousel__item tutorial__item">
+  <a
+    href="/help/faq/reading-log"
+    tabindex="0"
+    data-ol-link-track=&quot;OnboardingCarouselClick|Organize&quot;
+  >
+    <img src="/static/images/onboarding/track.png"
+      alt=""
+      
+      
+    >
+    <div class="card__text">
+      <p>Acompanhe seus livros favoritos</p>
+      <p class="small">Organize seus livros utilizando listas e registros de leitura</p>
+    </div>
+  </a>
+</div>
+
+
+      
+
+
+
+
+
+
+
+
+
+
+<div class="carousel__item tutorial__item">
+  <a
+    href="/explore"
+    tabindex="0"
+    data-ol-link-track=&quot;OnboardingCarouselClick|Explore&quot;
+  >
+    <img src="/static/images/onboarding/library_explorer.png"
+      alt=""
+      
+      
+    >
+    <div class="card__text">
+      <p>Teste o explorador virtual da Library</p>
+      <p class="small">Estantes digitais organizadas como uma biblioteca física</p>
+    </div>
+  </a>
+</div>
+
+
+      
+
+
+
+
+
+
+
+
+
+
+<div class="carousel__item tutorial__item">
+  <a
+    href="/search/inside"
+    tabindex="0"
+    data-ol-link-track=&quot;OnboardingCarouselClick|FulltextSearch&quot;
+  >
+    <img src="/static/images/onboarding/fulltext.png"
+      alt=""
+      
+      
+    >
+    <div class="card__text">
+      <p>Try Fulltext Search</p>
+      <p class="small">Encontre resultados correspondentes no texto de milhões de livros</p>
+    </div>
+  </a>
+</div>
+
+
+      
+
+
+
+
+
+
+
+
+
+
+<div class="carousel__item tutorial__item">
+  <a
+    href="/librarians"
+    tabindex="0"
+    data-ol-link-track=&quot;OnboardingCarouselClick|Librarians&quot;
+  >
+    <img src="/static/images/onboarding/librarian.png"
+      alt=""
+      
+      
+    >
+    <div class="card__text">
+      <p>Seja um Bibliotecário Aberto</p>
+      <p class="small">Dezenas de formas que você pode ajudar a melhorar a biblioteca</p>
+    </div>
+  </a>
+</div>
+
+
+      
+
+
+
+
+
+
+
+
+
+
+<div class="carousel__item tutorial__item">
+  <a
+    href="/volunteer"
+    tabindex="0"
+    data-ol-link-track=&quot;OnboardingCarouselClick|Volunteer&quot;
+  >
+    <img src="/static/images/onboarding/volunteer.png"
+      alt=""
+      
+      
+      data-attribution="Volunteer by Candy Design from the Noun Project"
+    >
+    <div class="card__text">
+      <p>Volunteer at Open Library</p>
+      <p class="small">Descubra oportunidades para melhorar a biblioteca</p>
+    </div>
+  </a>
+</div>
+
+
+      
+
+
+
+
+
+
+
+
+
+
+<div class="carousel__item tutorial__item">
+  <a
+    href="https://forms.gle/enM9rGoPBGB89kd4A"
+    tabindex="0"
+    data-ol-link-track=&quot;OnboardingCarouselClick|Feedback&quot;
+  >
+    <img src="/static/images/onboarding/feedback.png"
+      alt=""
+      
+      
+      data-attribution="Reading by Chattapat from the Noun Project"
+    >
+    <div class="card__text">
+      <p>Envie feedback para nós</p>
+      <p class="small">Seu feedback nos ajuda a melhorar essas casrtas</p>
+    </div>
+  </a>
+</div>
+
+
+    </div>
+  </div>
+</div>
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="lazy-carousel" data-config="{&quot;query&quot;: &quot;trending_score_hourly_sum:[1 TO *] readinglog_count:[4 TO *] -subject:\&quot;content_warning:cover\&quot;&quot;, &quot;sort&quot;: &quot;trending&quot;, &quot;key&quot;: &quot;trending&quot;, &quot;limit&quot;: 20, &quot;search&quot;: false, &quot;has_fulltext_only&quot;: false, &quot;layout&quot;: &quot;carousel&quot;, &quot;fallback&quot;: false, &quot;title&quot;: &quot;Trending Books&quot;}">
+    
+
+<div class=" loadingIndicator ">
+  <figure>
+  <img src="/static/images/ajax-loader-bar.gif" alt="Loading indicator" loading="lazy">
+  <figcaption style="
+      justify-content: center;
+      display: flex;
+  ">Loading carousel</figcaption>
+  </figure>
+</div>
+
+    <div class="lazy-carousel-retry hidden">
+        Falha ao carregar carrossel. <a href="#" class="retry-btn">Tentar novamente?</a>
+    </div>
+</div>
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="lazy-carousel" data-config="{&quot;query&quot;: &quot;ddc:8* first_publish_year:[* TO 1950] publish_year:[2000 TO *] NOT public_scan_b:false -subject:\&quot;content_warning:cover\&quot;&quot;, &quot;sort&quot;: &quot;trending&quot;, &quot;key&quot;: &quot;public_domain&quot;, &quot;limit&quot;: 20, &quot;search&quot;: false, &quot;has_fulltext_only&quot;: true, &quot;layout&quot;: &quot;carousel&quot;, &quot;fallback&quot;: false, &quot;title&quot;: &quot;Livros cl\u00e1ssicos&quot;}">
+    
+
+<div class=" loadingIndicator ">
+  <figure>
+  <img src="/static/images/ajax-loader-bar.gif" alt="Loading indicator" loading="lazy">
+  <figcaption style="
+      justify-content: center;
+      display: flex;
+  ">Loading carousel</figcaption>
+  </figure>
+</div>
+
+    <div class="lazy-carousel-retry hidden">
+        Falha ao carregar carrossel. <a href="#" class="retry-btn">Tentar novamente?</a>
+    </div>
+</div>
+
+
+  
+  
+
+<div class="carousel-section">
+  <div class="carousel-section-header">
+    <h2 class="home-h2">
+      <a data-ol-link-track="BookCarousel|HeaderClick|staff_picks" href="https://archive.org/search.php?query=openlibrary_work%3A%28%2A%29+AND+%28collection%3A%28inlibrary%29+OR+%28%21collection%3A%28printdisabled%29%29%29+AND+%28lending___available_to_browse%3Atrue+OR+lending___available_to_borrow%3Atrue%29+AND+openlibrary_subject%3Aopenlibrary_staff_picks+AND+%21collection%3A%28no-preview%29&amp;sort=-lending___last_browse">Livros que amamos</a>
+    </h2>
+  </div>
+  <div class="carousel-container carousel-container-decorated">
+    <div class="carousel   carousel--progressively-enhanced"
+      data-config="{&quot;booksPerBreakpoint&quot;: [6, 5, 4, 3, 2, 1], &quot;analyticsCategory&quot;: &quot;BookCarousel&quot;, &quot;carouselKey&quot;: &quot;staff_picks&quot;, &quot;i18n&quot;: {&quot;loading&quot;: &quot;Loading...&quot;}, &quot;loadMore&quot;: {&quot;queryType&quot;: &quot;BROWSE&quot;, &quot;q&quot;: &quot;&quot;, &quot;pageMode&quot;: &quot;page&quot;, &quot;limit&quot;: 18, &quot;layout&quot;: &quot;carousel&quot;, &quot;key&quot;: &quot;staff_picks&quot;, &quot;subject&quot;: &quot;openlibrary_staff_picks&quot;, &quot;secondaryAction&quot;: false, &quot;sorts&quot;: &quot;lending___last_browse desc&quot;, &quot;hasFulltextOnly&quot;: true}}">
+      
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL15982652M" data-ol-link-track="BookCarousel|CoverClick|staff_picks">
+      <img class="bookcover" loading="lazy"
+        title="The 7 habits of highly effective people por Stephen R. Covey, Sean Covey"
+        alt="The 7 habits of highly effective people por Stephen R. Covey, Sean Covey"
+      src="//covers.openlibrary.org/b/id/15131309-M.jpg"/>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  <a href="/borrow/ia/sevenhabitsofhi00cove?ref=ol" title="Pegar emprestado o eBook a partir do Internet Archive" class="cta-btn cta-btn--ia cta-btn--available cta-btn--borrow js-login-intent"
+      data-ol-link-track="BookCarousel|CTAClick|staff_picks"
+
+      data-action="Empréstimo" data-title="The 7 habits of highly effective people" data-type="book" data-resumeurl="/books/OL15982652M"
+      >Empréstimo</a>
+</div>
+
+
+
+
+</div>
+
+      
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL27154489M" data-ol-link-track="BookCarousel|CoverClick|staff_picks">
+      <img class="bookcover" loading="lazy"
+        title="The new Jim Crow por Michelle Alexander"
+        alt="The new Jim Crow por Michelle Alexander"
+      src="//covers.openlibrary.org/b/id/14826738-M.jpg"/>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  <a href="/borrow/ia/newjimcrowmassin0000alex?ref=ol" title="Pegar emprestado o eBook a partir do Internet Archive" class="cta-btn cta-btn--ia cta-btn--available cta-btn--borrow js-login-intent"
+      data-ol-link-track="BookCarousel|CTAClick|staff_picks"
+
+      data-action="Empréstimo" data-title="The new Jim Crow" data-type="book" data-resumeurl="/books/OL27154489M"
+      >Empréstimo</a>
+</div>
+
+
+
+
+</div>
+
+      
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL347357M" data-ol-link-track="BookCarousel|CoverClick|staff_picks">
+      <img class="bookcover" loading="lazy"
+        title="Moby-Dick, or, The whale por Herman Melville"
+        alt="Moby-Dick, or, The whale por Herman Melville"
+      src="//covers.openlibrary.org/b/id/14860393-M.jpg"/>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  <a href="/borrow/ia/mobydickorwhal00melv?ref=ol" title="Pegar emprestado o eBook a partir do Internet Archive" class="cta-btn cta-btn--ia cta-btn--available cta-btn--borrow js-login-intent"
+      data-ol-link-track="BookCarousel|CTAClick|staff_picks"
+
+      data-action="Empréstimo" data-title="Moby-Dick, or, The whale" data-type="book" data-resumeurl="/books/OL347357M"
+      >Empréstimo</a>
+</div>
+
+
+
+
+</div>
+
+      
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL32772713M" data-ol-link-track="BookCarousel|CoverClick|staff_picks">
+      <img class="bookcover" loading="lazy"
+        title="The Adventures of Huckleberry Finn por Mark Twain"
+        alt="The Adventures of Huckleberry Finn por Mark Twain"
+      src="//covers.openlibrary.org/b/id/11403085-M.jpg"/>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  <a href="/borrow/ia/isbn_0816130795?ref=ol" title="Pegar emprestado o eBook a partir do Internet Archive" class="cta-btn cta-btn--ia cta-btn--available cta-btn--borrow js-login-intent"
+      data-ol-link-track="BookCarousel|CTAClick|staff_picks"
+
+      data-action="Empréstimo" data-title="The Adventures of Huckleberry Finn" data-type="book" data-resumeurl="/books/OL32772713M"
+      >Empréstimo</a>
+</div>
+
+
+
+
+</div>
+
+      
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL30777105M" data-ol-link-track="BookCarousel|CoverClick|staff_picks">
+      <img class="bookcover" loading="lazy"
+        title="Stellaluna por Janell Cannon"
+        alt="Stellaluna por Janell Cannon"
+      src="//covers.openlibrary.org/b/id/15125500-M.jpg"/>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  <a href="/borrow/ia/stellaluna00jane_0?ref=ol" title="Pegar emprestado o eBook a partir do Internet Archive" class="cta-btn cta-btn--ia cta-btn--available cta-btn--borrow js-login-intent"
+      data-ol-link-track="BookCarousel|CTAClick|staff_picks"
+
+      data-action="Empréstimo" data-title="Stellaluna" data-type="book" data-resumeurl="/books/OL30777105M"
+      >Empréstimo</a>
+</div>
+
+
+
+
+</div>
+
+      
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL8870195M" data-ol-link-track="BookCarousel|CoverClick|staff_picks">
+      <img class="bookcover" loading="lazy"
+        title="Wuthering Heights por Emily Brontë"
+        alt="Wuthering Heights por Emily Brontë"
+      src="//covers.openlibrary.org/b/id/8250709-M.jpg"/>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  <a href="/borrow/ia/wutheringheights00emil_0?ref=ol" title="Pegar emprestado o eBook a partir do Internet Archive" class="cta-btn cta-btn--ia cta-btn--available cta-btn--borrow js-login-intent"
+      data-ol-link-track="BookCarousel|CTAClick|staff_picks"
+
+      data-action="Empréstimo" data-title="Wuthering Heights" data-type="book" data-resumeurl="/books/OL8870195M"
+      >Empréstimo</a>
+</div>
+
+
+
+
+</div>
+
+      
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL37851238M" data-ol-link-track="BookCarousel|CoverClick|staff_picks">
+      <img class="bookcover" loading="lazy"
+        title="The Da Vinci Code por Dan Brown"
+        alt="The Da Vinci Code por Dan Brown"
+      data-lazy="//covers.openlibrary.org/b/id/12728840-M.jpg"
+      src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="/>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  <a href="/borrow/ia/elcodigodavinci0000brow_d4w8?ref=ol" title="Pegar emprestado o eBook a partir do Internet Archive" class="cta-btn cta-btn--ia cta-btn--available cta-btn--borrow js-login-intent"
+      data-ol-link-track="BookCarousel|CTAClick|staff_picks"
+
+      data-action="Empréstimo" data-title="The Da Vinci Code" data-type="book" data-resumeurl="/books/OL37851238M"
+      >Empréstimo</a>
+</div>
+
+
+
+
+</div>
+
+      
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL3561303M" data-ol-link-track="BookCarousel|CoverClick|staff_picks">
+      <img class="bookcover" loading="lazy"
+        title="The jungle por Upton Sinclair"
+        alt="The jungle por Upton Sinclair"
+      data-lazy="//covers.openlibrary.org/b/id/15166224-M.jpg"
+      src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="/>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  <a href="/borrow/ia/jungleauthoritat00sinc?ref=ol" title="Pegar emprestado o eBook a partir do Internet Archive" class="cta-btn cta-btn--ia cta-btn--available cta-btn--borrow js-login-intent"
+      data-ol-link-track="BookCarousel|CTAClick|staff_picks"
+
+      data-action="Empréstimo" data-title="The jungle" data-type="book" data-resumeurl="/books/OL3561303M"
+      >Empréstimo</a>
+</div>
+
+
+
+
+</div>
+
+      
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL32780065M" data-ol-link-track="BookCarousel|CoverClick|staff_picks">
+      <img class="bookcover" loading="lazy"
+        title="Duma por Stephen King"
+        alt="Duma por Stephen King"
+      data-lazy="//covers.openlibrary.org/b/id/14653088-M.jpg"
+      src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="/>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  <a href="/borrow/ia/duma0000king?ref=ol" title="Pegar emprestado o eBook a partir do Internet Archive" class="cta-btn cta-btn--ia cta-btn--available cta-btn--borrow js-login-intent"
+      data-ol-link-track="BookCarousel|CTAClick|staff_picks"
+
+      data-action="Empréstimo" data-title="Duma" data-type="book" data-resumeurl="/books/OL32780065M"
+      >Empréstimo</a>
+</div>
+
+
+
+
+</div>
+
+      
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL13118251M" data-ol-link-track="BookCarousel|CoverClick|staff_picks">
+      <img class="bookcover" loading="lazy"
+        title="Ambar En Cuarto Y Sin Su Amigo / Amber Brown Goes Fourth por Paula Danziger"
+        alt="Ambar En Cuarto Y Sin Su Amigo / Amber Brown Goes Fourth por Paula Danziger"
+      data-lazy="//covers.openlibrary.org/b/id/12895965-M.jpg"
+      src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="/>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  <a href="/borrow/ia/ambarencuartoysi0000danz?ref=ol" title="Pegar emprestado o eBook a partir do Internet Archive" class="cta-btn cta-btn--ia cta-btn--available cta-btn--borrow js-login-intent"
+      data-ol-link-track="BookCarousel|CTAClick|staff_picks"
+
+      data-action="Empréstimo" data-title="Ambar En Cuarto Y Sin Su Amigo / Amber Brown Goes Fourth" data-type="book" data-resumeurl="/books/OL13118251M"
+      >Empréstimo</a>
+</div>
+
+
+
+
+</div>
+
+      
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL29789836M" data-ol-link-track="BookCarousel|CoverClick|staff_picks">
+      <img class="bookcover" loading="lazy"
+        title="Le passage por Justin Cronin"
+        alt="Le passage por Justin Cronin"
+      data-lazy="//covers.openlibrary.org/b/id/10411353-M.jpg"
+      src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="/>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  <a href="/borrow/ia/lepassage0000cron?ref=ol" title="Pegar emprestado o eBook a partir do Internet Archive" class="cta-btn cta-btn--ia cta-btn--available cta-btn--borrow js-login-intent"
+      data-ol-link-track="BookCarousel|CTAClick|staff_picks"
+
+      data-action="Empréstimo" data-title="Le passage" data-type="book" data-resumeurl="/books/OL29789836M"
+      >Empréstimo</a>
+</div>
+
+
+
+
+</div>
+
+      
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL26336926M" data-ol-link-track="BookCarousel|CoverClick|staff_picks">
+      <img class="bookcover" loading="lazy"
+        title="Runaway Ralph por Beverly Cleary"
+        alt="Runaway Ralph por Beverly Cleary"
+      data-lazy="//covers.openlibrary.org/b/id/14925041-M.jpg"
+      src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="/>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  <a href="/borrow/ia/isbn_0671296116?ref=ol" title="Pegar emprestado o eBook a partir do Internet Archive" class="cta-btn cta-btn--ia cta-btn--available cta-btn--borrow js-login-intent"
+      data-ol-link-track="BookCarousel|CTAClick|staff_picks"
+
+      data-action="Empréstimo" data-title="Runaway Ralph" data-type="book" data-resumeurl="/books/OL26336926M"
+      >Empréstimo</a>
+</div>
+
+
+
+
+</div>
+
+      
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL8235935M" data-ol-link-track="BookCarousel|CoverClick|staff_picks">
+      <img class="bookcover" loading="lazy"
+        title="The Time Machine por H. G. Wells"
+        alt="The Time Machine por H. G. Wells"
+      data-lazy="//covers.openlibrary.org/b/id/15116560-M.jpg"
+      src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="/>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  <a
+    href="/books/OL8235935M"
+    class="cta-btn cta-btn--missing"
+    title="Esse livro está emprestado no momento. Por favor, volte a consultar mais tarde."
+    data-ol-link-track="BookCarousel|CTAClick|staff_picks"
+
+  >Emprestado</a>
+</div>
+
+
+
+
+</div>
+
+      
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL1736997M" data-ol-link-track="BookCarousel|CoverClick|staff_picks">
+      <img class="bookcover" loading="lazy"
+        title="The yellow wallpaper por Charlotte Perkins Gilman, Aric Cushing, Logan Thomas, SparkNotes, Bryan Hunt, A. J. Alexander, Steven Stern, Aileen Oracion, Twisted Classics, Anne Geer, Sara Barkat, Period Time Publishing, Félix Gerónimo, Agustín López Tobajas, Nicolae Sfetcu, Erminia Passannanti"
+        alt="The yellow wallpaper por Charlotte Perkins Gilman, Aric Cushing, Logan Thomas, SparkNotes, Bryan Hunt, A. J. Alexander, Steven Stern, Aileen Oracion, Twisted Classics, Anne Geer, Sara Barkat, Period Time Publishing, Félix Gerónimo, Agustín López Tobajas, Nicolae Sfetcu, Erminia Passannanti"
+      data-lazy="//covers.openlibrary.org/b/id/608778-M.jpg"
+      src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="/>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  <a href="/borrow/ia/yellowwallpaper0000gilm?ref=ol" title="Pegar emprestado o eBook a partir do Internet Archive" class="cta-btn cta-btn--ia cta-btn--available cta-btn--borrow js-login-intent"
+      data-ol-link-track="BookCarousel|CTAClick|staff_picks"
+
+      data-action="Empréstimo" data-title="The yellow wallpaper" data-type="book" data-resumeurl="/books/OL1736997M"
+      >Empréstimo</a>
+</div>
+
+
+
+
+</div>
+
+    </div>
+  </div>
+</div>
+
+
+
+  
+
+<div class="carousel-section">
+  <div class="carousel-section-header">
+    <h2 class="home-h2">
+      <a data-ol-link-track="BookCarousel|HeaderClick|recently_returned" href="https://archive.org/search.php?query=openlibrary_work%3A%28%2A%29+AND+collection%3A%28inlibrary%29+AND+%28lending___available_to_browse%3Atrue+OR+lending___available_to_borrow%3Atrue%29+AND+%21collection%3A%28no-preview%29&amp;sort=-lending___last_browse">Devoluções recentes</a>
+    </h2>
+  </div>
+  <div class="carousel-container carousel-container-decorated">
+    <div class="carousel   carousel--progressively-enhanced"
+      data-config="{&quot;booksPerBreakpoint&quot;: [6, 5, 4, 3, 2, 1], &quot;analyticsCategory&quot;: &quot;BookCarousel&quot;, &quot;carouselKey&quot;: &quot;recently_returned&quot;, &quot;i18n&quot;: {&quot;loading&quot;: &quot;Loading...&quot;}, &quot;loadMore&quot;: {&quot;queryType&quot;: &quot;BROWSE&quot;, &quot;q&quot;: &quot;&quot;, &quot;pageMode&quot;: &quot;page&quot;, &quot;limit&quot;: 18, &quot;layout&quot;: &quot;carousel&quot;, &quot;key&quot;: &quot;recently_returned&quot;, &quot;subject&quot;: &quot;&quot;, &quot;secondaryAction&quot;: false, &quot;sorts&quot;: &quot;lending___last_browse desc&quot;, &quot;hasFulltextOnly&quot;: true}}">
+      
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL17172682M" data-ol-link-track="BookCarousel|CoverClick|recently_returned">
+      <img class="bookcover" loading="lazy"
+        title="Louis I. Khan por Robert McCarter"
+        alt="Louis I. Khan por Robert McCarter"
+      src="//covers.openlibrary.org/b/id/8494334-M.jpg"/>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  <a href="/borrow/ia/louisikahn0000mcca?ref=ol" title="Pegar emprestado o eBook a partir do Internet Archive" class="cta-btn cta-btn--ia cta-btn--available cta-btn--borrow js-login-intent"
+      data-ol-link-track="BookCarousel|CTAClick|recently_returned"
+
+      data-action="Empréstimo" data-title="Louis I. Khan" data-type="book" data-resumeurl="/books/OL17172682M"
+      >Empréstimo</a>
+</div>
+
+
+
+
+</div>
+
+      
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL18365567M" data-ol-link-track="BookCarousel|CoverClick|recently_returned">
+      <img class="bookcover" loading="lazy"
+        title="To fish in common por Daniel L. Boxberger"
+        alt="To fish in common por Daniel L. Boxberger"
+      src="//covers.openlibrary.org/b/id/5416105-M.jpg"/>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  <a href="/borrow/ia/tofishincommonet0000boxb?ref=ol" title="Pegar emprestado o eBook a partir do Internet Archive" class="cta-btn cta-btn--ia cta-btn--available cta-btn--borrow js-login-intent"
+      data-ol-link-track="BookCarousel|CTAClick|recently_returned"
+
+      data-action="Empréstimo" data-title="To fish in common" data-type="book" data-resumeurl="/books/OL18365567M"
+      >Empréstimo</a>
+</div>
+
+
+
+
+</div>
+
+      
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL355632M" data-ol-link-track="BookCarousel|CoverClick|recently_returned">
+      <img class="bookcover" loading="lazy"
+        title="Everyday Stalinism por Sheila Fitzpatrick"
+        alt="Everyday Stalinism por Sheila Fitzpatrick"
+      src="//covers.openlibrary.org/b/id/121239-M.jpg"/>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  <a href="/borrow/ia/everydaystalinis0000fitz?ref=ol" title="Pegar emprestado o eBook a partir do Internet Archive" class="cta-btn cta-btn--ia cta-btn--available cta-btn--borrow js-login-intent"
+      data-ol-link-track="BookCarousel|CTAClick|recently_returned"
+
+      data-action="Empréstimo" data-title="Everyday Stalinism" data-type="book" data-resumeurl="/books/OL355632M"
+      >Empréstimo</a>
+</div>
+
+
+
+
+</div>
+
+      
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL24372140M" data-ol-link-track="BookCarousel|CoverClick|recently_returned">
+      <img class="bookcover" loading="lazy"
+        title="Alistair underwater por Marilyn Sadler"
+        alt="Alistair underwater por Marilyn Sadler"
+      src="//covers.openlibrary.org/b/id/6609977-M.jpg"/>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  <a href="/borrow/ia/alistairunderwat00sadl?ref=ol" title="Pegar emprestado o eBook a partir do Internet Archive" class="cta-btn cta-btn--ia cta-btn--available cta-btn--borrow js-login-intent"
+      data-ol-link-track="BookCarousel|CTAClick|recently_returned"
+
+      data-action="Empréstimo" data-title="Alistair underwater" data-type="book" data-resumeurl="/books/OL24372140M"
+      >Empréstimo</a>
+</div>
+
+
+
+
+</div>
+
+      
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL4271001M" data-ol-link-track="BookCarousel|CoverClick|recently_returned">
+      <img class="bookcover" loading="lazy"
+        title="101 hymn stories por Kenneth W. Osbeck"
+        alt="101 hymn stories por Kenneth W. Osbeck"
+      src="//covers.openlibrary.org/b/id/628033-M.jpg"/>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  <a href="/borrow/ia/101hymnstories0000osbe?ref=ol" title="Pegar emprestado o eBook a partir do Internet Archive" class="cta-btn cta-btn--ia cta-btn--available cta-btn--borrow js-login-intent"
+      data-ol-link-track="BookCarousel|CTAClick|recently_returned"
+
+      data-action="Empréstimo" data-title="101 hymn stories" data-type="book" data-resumeurl="/books/OL4271001M"
+      >Empréstimo</a>
+</div>
+
+
+
+
+</div>
+
+      
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL2530402M" data-ol-link-track="BookCarousel|CoverClick|recently_returned">
+      <img class="bookcover" loading="lazy"
+        title="The past is a foreign country por Lowenthal, David."
+        alt="The past is a foreign country por Lowenthal, David."
+      src="//covers.openlibrary.org/b/id/332554-M.jpg"/>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  <a href="/borrow/ia/pastisforeigncou0000lowe?ref=ol" title="Pegar emprestado o eBook a partir do Internet Archive" class="cta-btn cta-btn--ia cta-btn--available cta-btn--borrow js-login-intent"
+      data-ol-link-track="BookCarousel|CTAClick|recently_returned"
+
+      data-action="Empréstimo" data-title="The past is a foreign country" data-type="book" data-resumeurl="/books/OL2530402M"
+      >Empréstimo</a>
+</div>
+
+
+
+
+</div>
+
+      
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL12432364M" data-ol-link-track="BookCarousel|CoverClick|recently_returned">
+      <img class="bookcover" loading="lazy"
+        title="ADHD in Adults por Russell Barkley, Kevin R. Murphy, Mariellen Fischer"
+        alt="ADHD in Adults por Russell Barkley, Kevin R. Murphy, Mariellen Fischer"
+      data-lazy="//covers.openlibrary.org/b/id/2960024-M.jpg"
+      src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="/>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  <a href="/borrow/ia/adhdinadultswhat0000bark?ref=ol" title="Pegar emprestado o eBook a partir do Internet Archive" class="cta-btn cta-btn--ia cta-btn--available cta-btn--borrow js-login-intent"
+      data-ol-link-track="BookCarousel|CTAClick|recently_returned"
+
+      data-action="Empréstimo" data-title="ADHD in Adults" data-type="book" data-resumeurl="/books/OL12432364M"
+      >Empréstimo</a>
+</div>
+
+
+
+
+</div>
+
+      
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL22579939M" data-ol-link-track="BookCarousel|CoverClick|recently_returned">
+      <img class="bookcover" loading="lazy"
+        title="The life and errors of John Dunton. por John Dunton, bookseller"
+        alt="The life and errors of John Dunton. por John Dunton, bookseller"
+      data-lazy="//covers.openlibrary.org/b/id/9649358-M.jpg"
+      src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="/>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  <a href="/borrow/ia/lifeerrorsofjohn0000dunt?ref=ol" title="Pegar emprestado o eBook a partir do Internet Archive" class="cta-btn cta-btn--ia cta-btn--available cta-btn--borrow js-login-intent"
+      data-ol-link-track="BookCarousel|CTAClick|recently_returned"
+
+      data-action="Empréstimo" data-title="The life and errors of John Dunton." data-type="book" data-resumeurl="/books/OL22579939M"
+      >Empréstimo</a>
+</div>
+
+
+
+
+</div>
+
+      
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL4906069M" data-ol-link-track="BookCarousel|CoverClick|recently_returned">
+      <img class="bookcover" loading="lazy"
+        title="Georges Rouault por Georges Rouault, Fabrice Hergott, Sarah Whitfield"
+        alt="Georges Rouault por Georges Rouault, Fabrice Hergott, Sarah Whitfield"
+      data-lazy="//covers.openlibrary.org/b/id/4704367-M.jpg"
+      src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="/>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  <a href="/borrow/ia/georgesrouault00roua?ref=ol" title="Pegar emprestado o eBook a partir do Internet Archive" class="cta-btn cta-btn--ia cta-btn--available cta-btn--borrow js-login-intent"
+      data-ol-link-track="BookCarousel|CTAClick|recently_returned"
+
+      data-action="Empréstimo" data-title="Georges Rouault" data-type="book" data-resumeurl="/books/OL4906069M"
+      >Empréstimo</a>
+</div>
+
+
+
+
+</div>
+
+      
+
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL8118001M" data-ol-link-track="BookCarousel|CoverClick|recently_returned">
+      <div class="carousel__item__blankcover"  title="Layout">
+        <div class="carousel__item__blankcover--title">
+Layout 
+</div>
+        <div class="carousel__item__blankcover--authors">
+Allen Hurlburt 
+</div>
+      </div>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  
+
+<a class="cta-btn cta-btn--available cta-btn--external" href="/books/OL8118001M/-/borrow?action=locate" target="_blank" rel="noopener noreferrer"
+  data-ol-link-track="CTAClick|Locate">Locate</a>
+
+</div>
+
+
+
+</div>
+
+      
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL29281093M" data-ol-link-track="BookCarousel|CoverClick|recently_returned">
+      <img class="bookcover" loading="lazy"
+        title="The Italians: Luca, Marco and Alessandro por Natalie Anderson, Katherine Garbera, Amy Andrews"
+        alt="The Italians: Luca, Marco and Alessandro por Natalie Anderson, Katherine Garbera, Amy Andrews"
+      data-lazy="//covers.openlibrary.org/b/id/10391718-M.jpg"
+      src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="/>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  <a href="/borrow/ia/italianslucamarc0000unse?ref=ol" title="Pegar emprestado o eBook a partir do Internet Archive" class="cta-btn cta-btn--ia cta-btn--available cta-btn--borrow js-login-intent"
+      data-ol-link-track="BookCarousel|CTAClick|recently_returned"
+
+      data-action="Empréstimo" data-title="The Italians: Luca, Marco and Alessandro" data-type="book" data-resumeurl="/books/OL29281093M"
+      >Empréstimo</a>
+</div>
+
+
+
+
+</div>
+
+      
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL4098913M" data-ol-link-track="BookCarousel|CoverClick|recently_returned">
+      <img class="bookcover" loading="lazy"
+        title="Tailoring, traditional and contemporary techniques por N. Marie Ledbetter"
+        alt="Tailoring, traditional and contemporary techniques por N. Marie Ledbetter"
+      data-lazy="//covers.openlibrary.org/b/id/12017587-M.jpg"
+      src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="/>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  <a href="/borrow/ia/tailoringtraditi0000ledb?ref=ol" title="Pegar emprestado o eBook a partir do Internet Archive" class="cta-btn cta-btn--ia cta-btn--available cta-btn--borrow js-login-intent"
+      data-ol-link-track="BookCarousel|CTAClick|recently_returned"
+
+      data-action="Empréstimo" data-title="Tailoring, traditional and contemporary techniques" data-type="book" data-resumeurl="/books/OL4098913M"
+      >Empréstimo</a>
+</div>
+
+
+
+
+</div>
+
+      
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL727022M" data-ol-link-track="BookCarousel|CoverClick|recently_returned">
+      <img class="bookcover" loading="lazy"
+        title="When money is king por Richard Hack"
+        alt="When money is king por Richard Hack"
+      data-lazy="//covers.openlibrary.org/b/id/3798031-M.jpg"
+      src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="/>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  <a href="/borrow/ia/whenmoneyiskingh00hack?ref=ol" title="Pegar emprestado o eBook a partir do Internet Archive" class="cta-btn cta-btn--ia cta-btn--available cta-btn--borrow js-login-intent"
+      data-ol-link-track="BookCarousel|CTAClick|recently_returned"
+
+      data-action="Empréstimo" data-title="When money is king" data-type="book" data-resumeurl="/books/OL727022M"
+      >Empréstimo</a>
+</div>
+
+
+
+
+</div>
+
+      
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL3304776M" data-ol-link-track="BookCarousel|CoverClick|recently_returned">
+      <img class="bookcover" loading="lazy"
+        title="Moscow 1812 por Adam Zamoyski"
+        alt="Moscow 1812 por Adam Zamoyski"
+      data-lazy="//covers.openlibrary.org/b/id/44880-M.jpg"
+      src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="/>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  <a href="/borrow/ia/moscow1812napole00zamo?ref=ol" title="Pegar emprestado o eBook a partir do Internet Archive" class="cta-btn cta-btn--ia cta-btn--available cta-btn--borrow js-login-intent"
+      data-ol-link-track="BookCarousel|CTAClick|recently_returned"
+
+      data-action="Empréstimo" data-title="Moscow 1812" data-type="book" data-resumeurl="/books/OL3304776M"
+      >Empréstimo</a>
+</div>
+
+
+
+
+</div>
+
+      
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL23077827M" data-ol-link-track="BookCarousel|CoverClick|recently_returned">
+      <img class="bookcover" loading="lazy"
+        title="John Constantine, Hellblazer por Mike Carey"
+        alt="John Constantine, Hellblazer por Mike Carey"
+      data-lazy="//covers.openlibrary.org/b/id/12454225-M.jpg"
+      src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="/>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  <a href="/borrow/ia/johnconstantineh0000care_q3l5?ref=ol" title="Pegar emprestado o eBook a partir do Internet Archive" class="cta-btn cta-btn--ia cta-btn--available cta-btn--borrow js-login-intent"
+      data-ol-link-track="BookCarousel|CTAClick|recently_returned"
+
+      data-action="Empréstimo" data-title="John Constantine, Hellblazer" data-type="book" data-resumeurl="/books/OL23077827M"
+      >Empréstimo</a>
+</div>
+
+
+
+
+</div>
+
+      
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL4413796M" data-ol-link-track="BookCarousel|CoverClick|recently_returned">
+      <img class="bookcover" loading="lazy"
+        title="Rational thinking por John Boyce Bennett"
+        alt="Rational thinking por John Boyce Bennett"
+      data-lazy="//covers.openlibrary.org/b/id/9499542-M.jpg"
+      src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="/>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  <a href="/borrow/ia/rationalthinking0000benn?ref=ol" title="Pegar emprestado o eBook a partir do Internet Archive" class="cta-btn cta-btn--ia cta-btn--available cta-btn--borrow js-login-intent"
+      data-ol-link-track="BookCarousel|CTAClick|recently_returned"
+
+      data-action="Empréstimo" data-title="Rational thinking" data-type="book" data-resumeurl="/books/OL4413796M"
+      >Empréstimo</a>
+</div>
+
+
+
+
+</div>
+
+      
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL2191515M" data-ol-link-track="BookCarousel|CoverClick|recently_returned">
+      <img class="bookcover" loading="lazy"
+        title="Trafficking por Berkeley Rice"
+        alt="Trafficking por Berkeley Rice"
+      data-lazy="//covers.openlibrary.org/b/id/9262318-M.jpg"
+      src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="/>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  <a href="/borrow/ia/traffickingboomb0000rice?ref=ol" title="Pegar emprestado o eBook a partir do Internet Archive" class="cta-btn cta-btn--ia cta-btn--available cta-btn--borrow js-login-intent"
+      data-ol-link-track="BookCarousel|CTAClick|recently_returned"
+
+      data-action="Empréstimo" data-title="Trafficking" data-type="book" data-resumeurl="/books/OL2191515M"
+      >Empréstimo</a>
+</div>
+
+
+
+
+</div>
+
+      
+
+<div class="book carousel__item">
+  <div class="book-cover">
+    <a href="/books/OL354492M" data-ol-link-track="BookCarousel|CoverClick|recently_returned">
+      <img class="bookcover" loading="lazy"
+        title="The New Way Things Work por David Macaulay"
+        alt="The New Way Things Work por David Macaulay"
+      data-lazy="//covers.openlibrary.org/b/id/12498543-M.jpg"
+      src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="/>
+    </a>
+  </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cta-button-group">
+  <a href="/borrow/ia/newwaythingswork00maca?ref=ol" title="Pegar emprestado o eBook a partir do Internet Archive" class="cta-btn cta-btn--ia cta-btn--available cta-btn--borrow js-login-intent"
+      data-ol-link-track="BookCarousel|CTAClick|recently_returned"
+
+      data-action="Empréstimo" data-title="The New Way Things Work" data-type="book" data-resumeurl="/books/OL354492M"
+      >Empréstimo</a>
+</div>
+
+
+
+
+</div>
+
+    </div>
+  </div>
+</div>
+
+
+
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="lazy-carousel" data-config="{&quot;query&quot;: &quot;subject:romance ebook_access:[borrowable TO *] first_publish_year:[1930 TO *] trending_score_hourly_sum:[1 TO *] -subject:\&quot;content_warning:cover\&quot;&quot;, &quot;sort&quot;: &quot;trending,trending_score_hourly_sum&quot;, &quot;key&quot;: &quot;romance&quot;, &quot;limit&quot;: 20, &quot;search&quot;: false, &quot;has_fulltext_only&quot;: true, &quot;layout&quot;: &quot;carousel&quot;, &quot;fallback&quot;: false, &quot;title&quot;: &quot;Romance&quot;}">
+    
+
+<div class=" loadingIndicator ">
+  <figure>
+  <img src="/static/images/ajax-loader-bar.gif" alt="Loading indicator" loading="lazy">
+  <figcaption style="
+      justify-content: center;
+      display: flex;
+  ">Loading carousel</figcaption>
+  </figure>
+</div>
+
+    <div class="lazy-carousel-retry hidden">
+        Falha ao carregar carrossel. <a href="#" class="retry-btn">Tentar novamente?</a>
+    </div>
+</div>
+
+
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="lazy-carousel" data-config="{&quot;query&quot;: &quot;ebook_access:[borrowable TO *] trending_score_hourly_sum:[1 TO *] (subject_key:(juvenile_audience OR children&#39;s_fiction OR juvenile_nonfiction OR juvenile_encyclopedias OR juvenile_riddles OR juvenile_poetry OR juvenile_wit_and_humor OR juvenile_limericks OR juvenile_dictionaries OR juvenile_non-fiction) OR subject:(\&quot;Juvenile literature\&quot; OR \&quot;Juvenile fiction\&quot; OR \&quot;pour la jeunesse\&quot; OR \&quot;pour enfants\&quot;)) -subject:\&quot;content_warning:cover\&quot;&quot;, &quot;sort&quot;: &quot;random.hourly&quot;, &quot;key&quot;: &quot;children&quot;, &quot;limit&quot;: 20, &quot;search&quot;: false, &quot;has_fulltext_only&quot;: true, &quot;layout&quot;: &quot;carousel&quot;, &quot;fallback&quot;: false, &quot;title&quot;: &quot;Infantil&quot;}">
+    
+
+<div class=" loadingIndicator ">
+  <figure>
+  <img src="/static/images/ajax-loader-bar.gif" alt="Loading indicator" loading="lazy">
+  <figcaption style="
+      justify-content: center;
+      display: flex;
+  ">Loading carousel</figcaption>
+  </figure>
+</div>
+
+    <div class="lazy-carousel-retry hidden">
+        Falha ao carregar carrossel. <a href="#" class="retry-btn">Tentar novamente?</a>
+    </div>
+</div>
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="lazy-carousel" data-config="{&quot;query&quot;: &quot;subject:thrillers ebook_access:[borrowable TO *] trending_score_hourly_sum:[1 TO *] -subject:\&quot;content_warning:cover\&quot;&quot;, &quot;sort&quot;: &quot;trending,trending_score_hourly_sum&quot;, &quot;key&quot;: &quot;thrillers&quot;, &quot;limit&quot;: 20, &quot;search&quot;: false, &quot;has_fulltext_only&quot;: true, &quot;layout&quot;: &quot;carousel&quot;, &quot;fallback&quot;: false, &quot;title&quot;: &quot;Suspense&quot;, &quot;url&quot;: &quot;/subjects/thrillers&quot;}">
+    
+
+<div class=" loadingIndicator ">
+  <figure>
+  <img src="/static/images/ajax-loader-bar.gif" alt="Loading indicator" loading="lazy">
+  <figcaption style="
+      justify-content: center;
+      display: flex;
+  ">Loading carousel</figcaption>
+  </figure>
+</div>
+
+    <div class="lazy-carousel-retry hidden">
+        Falha ao carregar carrossel. <a href="#" class="retry-btn">Tentar novamente?</a>
+    </div>
+</div>
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="lazy-carousel" data-config="{&quot;query&quot;: &quot;subject_key:textbooks publish_year:[1990 TO *] ebook_access:[borrowable TO *] -subject:\&quot;content_warning:cover\&quot;&quot;, &quot;sort&quot;: &quot;trending&quot;, &quot;key&quot;: &quot;textbooks&quot;, &quot;limit&quot;: 20, &quot;search&quot;: false, &quot;has_fulltext_only&quot;: true, &quot;layout&quot;: &quot;carousel&quot;, &quot;fallback&quot;: false, &quot;title&quot;: &quot;Apostilas&quot;, &quot;url&quot;: &quot;/subjects/textbooks&quot;}">
+    
+
+<div class=" loadingIndicator ">
+  <figure>
+  <img src="/static/images/ajax-loader-bar.gif" alt="Loading indicator" loading="lazy">
+  <figcaption style="
+      justify-content: center;
+      display: flex;
+  ">Loading carousel</figcaption>
+  </figure>
+</div>
+
+    <div class="lazy-carousel-retry hidden">
+        Falha ao carregar carrossel. <a href="#" class="retry-btn">Tentar novamente?</a>
+    </div>
+</div>
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="lazy-carousel" data-config="{&quot;query&quot;: &quot;(subject:authorsalliance OR publisher:\&quot;MIT Press\&quot; OR subject:mitpress) ebook_access:[borrowable TO *] -subject:\&quot;content_warning:cover\&quot;&quot;, &quot;sort&quot;: &quot;trending&quot;, &quot;key&quot;: &quot;authorsalliance_mit_press&quot;, &quot;limit&quot;: 20, &quot;search&quot;: false, &quot;has_fulltext_only&quot;: true, &quot;layout&quot;: &quot;carousel&quot;, &quot;fallback&quot;: false, &quot;title&quot;: &quot;Authors Alliance e MIT Press&quot;}">
+    
+
+<div class=" loadingIndicator ">
+  <figure>
+  <img src="/static/images/ajax-loader-bar.gif" alt="Loading indicator" loading="lazy">
+  <figcaption style="
+      justify-content: center;
+      display: flex;
+  ">Loading carousel</figcaption>
+  </figure>
+</div>
+
+    <div class="lazy-carousel-retry hidden">
+        Falha ao carregar carrossel. <a href="#" class="retry-btn">Tentar novamente?</a>
+    </div>
+</div>
+
+
+  
+  
+<div class="carousel-section">
+  <div class="carousel-section-header">
+    <h2 class="home-h2"><a href="/subjects">Explorar por tema</a></h2>
+  </div>
+  <div class="carousel-container">
+    <div class="carousel carousel--progressively-enhanced"
+      data-config="{&quot;carouselKey&quot;: &quot;categories&quot;, &quot;booksPerBreakpoint&quot;: [6, 5, 4, 3, 2, 2]}">
+      <div class="category-item carousel__item">
+        <a class="category-nostyle" data-ol-link-track="CarouselCategories"
+           href="/subjects/art#sort=date_published&ebooks=true">
+          <div class="category-icon">
+            <img class="category-img" src="/static/images/categories/art.svg"
+                width="30" height="30"
+                loading="lazy"
+                alt=""/>
+          </div>
+          <p class="category-title">Art</p>
+          <p class="category-count">132.357 livros</p>
+        </a>
+      </div>
+      <div class="category-item carousel__item">
+        <a class="category-nostyle" data-ol-link-track="CarouselCategories"
+           href="/subjects/science_fiction#sort=date_published&ebooks=true">
+          <div class="category-icon">
+            <img class="category-img" src="/static/images/categories/science_fiction.svg"
+                width="30" height="30"
+                loading="lazy"
+                alt=""/>
+          </div>
+          <p class="category-title">Science Fiction</p>
+          <p class="category-count">21.075 livros</p>
+        </a>
+      </div>
+      <div class="category-item carousel__item">
+        <a class="category-nostyle" data-ol-link-track="CarouselCategories"
+           href="/subjects/fantasy#sort=date_published&ebooks=true">
+          <div class="category-icon">
+            <img class="category-img" src="/static/images/categories/fantasy.svg"
+                width="30" height="30"
+                loading="lazy"
+                alt=""/>
+          </div>
+          <p class="category-title">Fantasy</p>
+          <p class="category-count">14.489 livros</p>
+        </a>
+      </div>
+      <div class="category-item carousel__item">
+        <a class="category-nostyle" data-ol-link-track="CarouselCategories"
+           href="/subjects/biographies#sort=date_published&ebooks=true">
+          <div class="category-icon">
+            <img class="category-img" src="/static/images/categories/biographies.svg"
+                width="30" height="30"
+                loading="lazy"
+                alt=""/>
+          </div>
+          <p class="category-title">Biographies</p>
+          <p class="category-count">26.602 livros</p>
+        </a>
+      </div>
+      <div class="category-item carousel__item">
+        <a class="category-nostyle" data-ol-link-track="CarouselCategories"
+           href="/subjects/recipes#sort=date_published&ebooks=true">
+          <div class="category-icon">
+            <img class="category-img" src="/static/images/categories/recipes.svg"
+                width="30" height="30"
+                loading="lazy"
+                alt=""/>
+          </div>
+          <p class="category-title">Recipes</p>
+          <p class="category-count">9.648 livros</p>
+        </a>
+      </div>
+      <div class="category-item carousel__item">
+        <a class="category-nostyle" data-ol-link-track="CarouselCategories"
+           href="/subjects/romance#sort=date_published&ebooks=true">
+          <div class="category-icon">
+            <img class="category-img" src="/static/images/categories/romance.svg"
+                width="30" height="30"
+                loading="lazy"
+                alt=""/>
+          </div>
+          <p class="category-title">Romance</p>
+          <p class="category-count">21.917 livros</p>
+        </a>
+      </div>
+      <div class="category-item carousel__item">
+        <a class="category-nostyle" data-ol-link-track="CarouselCategories"
+           href="/subjects/textbooks#sort=date_published&ebooks=true">
+          <div class="category-icon">
+            <img class="category-img" src="/static/images/categories/textbooks.svg"
+                width="30" height="30"
+                loading="lazy"
+                alt=""/>
+          </div>
+          <p class="category-title">Apostilas</p>
+          <p class="category-count">39.710 livros</p>
+        </a>
+      </div>
+      <div class="category-item carousel__item">
+        <a class="category-nostyle" data-ol-link-track="CarouselCategories"
+           href="/subjects/children#sort=date_published&ebooks=true">
+          <div class="category-icon">
+            <img class="category-img" src="/static/images/categories/children.svg"
+                width="30" height="30"
+                loading="lazy"
+                alt=""/>
+          </div>
+          <p class="category-title">Infantil</p>
+          <p class="category-count">60.361 livros</p>
+        </a>
+      </div>
+      <div class="category-item carousel__item">
+        <a class="category-nostyle" data-ol-link-track="CarouselCategories"
+           href="/subjects/history#sort=date_published&ebooks=true">
+          <div class="category-icon">
+            <img class="category-img" src="/static/images/categories/history.svg"
+                width="30" height="30"
+                loading="lazy"
+                alt=""/>
+          </div>
+          <p class="category-title">Histórico</p>
+          <p class="category-count">2.525.377 livros</p>
+        </a>
+      </div>
+      <div class="category-item carousel__item">
+        <a class="category-nostyle" data-ol-link-track="CarouselCategories"
+           href="/subjects/medicine#sort=date_published&ebooks=true">
+          <div class="category-icon">
+            <img class="category-img" src="/static/images/categories/medicine.svg"
+                width="30" height="30"
+                loading="lazy"
+                alt=""/>
+          </div>
+          <p class="category-title">Medicine</p>
+          <p class="category-count">61.930 livros</p>
+        </a>
+      </div>
+      <div class="category-item carousel__item">
+        <a class="category-nostyle" data-ol-link-track="CarouselCategories"
+           href="/subjects/religion#sort=date_published&ebooks=true">
+          <div class="category-icon">
+            <img class="category-img" src="/static/images/categories/religion.svg"
+                width="30" height="30"
+                loading="lazy"
+                alt=""/>
+          </div>
+          <p class="category-title">Religion</p>
+          <p class="category-count">168.429 livros</p>
+        </a>
+      </div>
+      <div class="category-item carousel__item">
+        <a class="category-nostyle" data-ol-link-track="CarouselCategories"
+           href="/subjects/mystery_and_detective_stories#sort=date_published&ebooks=true">
+          <div class="category-icon">
+            <img class="category-img" src="/static/images/categories/mystery_and_detective_stories.svg"
+                width="30" height="30"
+                loading="lazy"
+                alt=""/>
+          </div>
+          <p class="category-title">Mistério e histórias de detetive</p>
+          <p class="category-count">16.033 livros</p>
+        </a>
+      </div>
+      <div class="category-item carousel__item">
+        <a class="category-nostyle" data-ol-link-track="CarouselCategories"
+           href="/subjects/plays#sort=date_published&ebooks=true">
+          <div class="category-icon">
+            <img class="category-img" src="/static/images/categories/plays.svg"
+                width="30" height="30"
+                loading="lazy"
+                alt=""/>
+          </div>
+          <p class="category-title">Plays</p>
+          <p class="category-count">3.036 livros</p>
+        </a>
+      </div>
+      <div class="category-item carousel__item">
+        <a class="category-nostyle" data-ol-link-track="CarouselCategories"
+           href="/subjects/music#sort=date_published&ebooks=true">
+          <div class="category-icon">
+            <img class="category-img" src="/static/images/categories/music.svg"
+                width="30" height="30"
+                loading="lazy"
+                alt=""/>
+          </div>
+          <p class="category-title">Música</p>
+          <p class="category-count">90.323 livros</p>
+        </a>
+      </div>
+      <div class="category-item carousel__item">
+        <a class="category-nostyle" data-ol-link-track="CarouselCategories"
+           href="/subjects/science#sort=date_published&ebooks=true">
+          <div class="category-icon">
+            <img class="category-img" src="/static/images/categories/science.svg"
+                width="30" height="30"
+                loading="lazy"
+                alt=""/>
+          </div>
+          <p class="category-title">Science</p>
+          <p class="category-count">104.607 livros</p>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+  <div id="home-stats">
+  <div class="head">
+    <h2 class="inline">Sobre a Biblioteca</h2>
+    <p class="inline sansserif large collapse">&nbsp;Isso é o que aconteceu nos últimos 28 dias. Mais em <a href="/recentchanges">mudanças recentes</a>.</p>
+  </div>
+
+  <div id="home-stats-charts">
+    <div class="statschart">
+      <div class="chartShow" onclick="window.location.href='//archive.org/stats';" title="Ver todos os visitantes de OpenLibrary.org">
+        <div id="visitors-graph" style="width:150px;height:60px;" title="Gráfico de área de visitantes únicos recentes"></div>
+        <a href="//archive.org/stats" title="Ver todos os visitantes de OpenLibrary.org"><span class="ticks">0</span><span class="label">Visitantes únicos</span></a>
+      </div>
+    </div>
+
+    <div class="statschart">
+      <div class="chartShow" onclick="window.location.href='/stats';" title="Quantos novos membros da Open Library nós recebemos?">
+        <div id="members-graph" style="width:150px;height:60px;" title="Area graph of new members"></div>
+        <a href="/stats" title="Quantos novos membros da Open Library nós recebemos?"><span class="ticks">106.407</span><span class="label">Novos membros</span></a>
+      </div>
+    </div>
+    <div class="statschart">
+      <div class="chartShow" onclick="window.location.href='/recentchanges';" title="Pessoas estão constantemente atualizando o catálogo">
+        <div id="edits-graph" style="width:150px;height:60px;" title="Gráfico de área de edições recentes do catálogo"></div>
+        <a href="/recentchanges" title="Pessoas estão constantemente atualizando o catálogo"><span class="ticks">172.668</span><span class="label">Edições ao catálogo</span></a>
+      </div>
+    </div>
+
+    <div class="statschart">
+      <div class="chartShow" onclick="window.location.href='/lists';" title="Membros podem criar listas">
+        <div id="lists-graph" style="width:150px;height:60px;" title="Gráfico de área de listas criadas recentemente"></div>
+        <a href="/lists" title="Membros podem criar listas"><span class="ticks">1.496</span><span class="label">Listas criadas</span></a>
+      </div>
+    </div>
+
+    <div class="statschart">
+      <div class="chartShow" onclick="window.location.href='/stats';" title="Somos uma biblioteca, logo, emprestamos livros também">
+        <div id="ebooks-graph" style="width:150px;height:60px;" title="Gráfico de área de e-books emprestados recentemente"></div>
+        <a href="/subjects/in_library#ebooks=true" title="Somos uma biblioteca, logo, emprestamos livros também"><span class="ticks">233.342</span><span class="label">eBooks emprestados</span></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="text/json+graph" id="graph-json-visitors-graph">[[1779840000000, 0], [1779926400000, 0], [1780012800000, 0], [1780099200000, 0], [1780185600000, 0], [1780272000000, 0], [1780358400000, 0], [1780444800000, 0], [1780531200000, 0], [1780617600000, 0], [1780704000000, 0], [1780790400000, 0], [1780876800000, 0], [1780963200000, 0], [1781049600000, 0], [1781136000000, 0], [1781222400000, 0], [1781308800000, 0], [1781395200000, 0], [1781481600000, 0], [1781568000000, 0], [1781654400000, 0], [1781740800000, 0], [1781827200000, 0], [1781913600000, 0], [1782000000000, 0], [1782086400000, 0], [1782172800000, 0], [1782259200000, 0]]</script>
+<script type="text/json+graph" id="graph-json-members-graph">[[1779926400000, 4141], [1780012800000, 4073], [1780099200000, 3746], [1780185600000, 4161], [1780272000000, 4306], [1780358400000, 4732], [1780444800000, 4293], [1780531200000, 4148], [1780617600000, 3947], [1780704000000, 3733], [1780790400000, 4032], [1780876800000, 4130], [1780963200000, 4383], [1781049600000, 4167], [1781136000000, 3825], [1781222400000, 3548], [1781308800000, 3494], [1781395200000, 3642], [1781481600000, 3898], [1781568000000, 3968], [1781654400000, 3710], [1781740800000, 3575], [1781827200000, 3409], [1781913600000, 2976], [1782000000000, 3221], [1782086400000, 3808], [1782172800000, 3720], [1782259200000, 1621]]</script>
+<script type="text/json+graph" id="graph-json-edits-graph">[[1779926400000, 6445], [1780012800000, 6482], [1780099200000, 7040], [1780185600000, 6831], [1780272000000, 7604], [1780358400000, 9334], [1780444800000, 6911], [1780531200000, 6686], [1780617600000, 6158], [1780704000000, 6059], [1780790400000, 5723], [1780876800000, 6625], [1780963200000, 6981], [1781049600000, 6199], [1781136000000, 7028], [1781222400000, 5088], [1781308800000, 5561], [1781395200000, 5634], [1781481600000, 6270], [1781568000000, 7030], [1781654400000, 6350], [1781740800000, 5428], [1781827200000, 5296], [1781913600000, 4342], [1782000000000, 4631], [1782086400000, 6529], [1782172800000, 5822], [1782259200000, 2581]]</script>
+<script type="text/json+graph" id="graph-json-lists-graph">[[1779926400000, 58], [1780012800000, 49], [1780099200000, 58], [1780185600000, 58], [1780272000000, 77], [1780358400000, 73], [1780444800000, 62], [1780531200000, 78], [1780617600000, 60], [1780704000000, 59], [1780790400000, 40], [1780876800000, 58], [1780963200000, 54], [1781049600000, 50], [1781136000000, 47], [1781222400000, 40], [1781308800000, 46], [1781395200000, 33], [1781481600000, 58], [1781568000000, 60], [1781654400000, 70], [1781740800000, 47], [1781827200000, 41], [1781913600000, 56], [1782000000000, 29], [1782086400000, 61], [1782172800000, 54], [1782259200000, 20]]</script>
+<script type="text/json+graph" id="graph-json-ebooks-graph">[[1779883440000, 8538.0], [1779969840000, 8364.0], [1780056240000, 8266.0], [1780142640000, 7805.0], [1780229040000, 8613.0], [1780315440000, 9270.0], [1780401840000, 9219.0], [1780488240000, 8881.0], [1780574640000, 8545.0], [1780661040000, 8188.0], [1780747440000, 7844.0], [1780833840000, 8758.0], [1780920240000, 9094.0], [1781006640000, 9072.0], [1781093040000, 9261.0], [1781179440000, 8278.0], [1781265840000, 8001.0], [1781352240000, 7803.0], [1781438640000, 8156.0], [1781525040000, 8618.0], [1781611440000, 8307.0], [1781697840000, 8079.0], [1781784240000, 8069.0], [1781870640000, 7437.0], [1781957040000, 7184.0], [1782043440000, 7798.0], [1782129840000, 8350.0], [1782216240000, 7544.0]]</script>
+
+
+  
+<div id="home-resources">
+  <div class="head">
+    <h2>Sobre o projeto</h2>
+  </div>
+
+  <div id="home-about">
+    <div id="home-about-mission">
+      <p id="home-about-mission-tldr">
+        Open Library é um catálogo de biblioteca aberto e editável, orientado a ter uma página web para todo livro já publicado.
+        <a href="/about" class="small sansserif">Mais</a>
+      </p>
+      <p id="home-about-mission-desc">
+        Assim como a Wikipedia, você pode contribuir ao catálogo com novas informações ou correções. Você pode explorar por <a href="/subjects">temas</a>, <a href="/authors">autores</a> ou <a href="/lists">listas</a> que os membros tenham criado. Se você adora livros, por que não ajudar a construir uma biblioteca?
+      </p>
+    </div>
+    <div class="home-resource-section">
+      <h3 class="collapse">
+        <a href="https://blog.openlibrary.org/" class="header">Últimas postagens do blog</a>
+      </h3>
+      <ul id="olBlog">
+        <li><a href="https://blog.openlibrary.org/2026/04/28/security-incident-disclosure-2024-04-28/">Security Incident Disclosure</a> - <em>28 de abril de 2026</em></li>
+        <li><a href="https://blog.openlibrary.org/2026/04/16/improving-search-by-10-percent/">Improving Search by 10%</a> - <em>16 de abril de 2026</em></li>
+        <li><a href="https://blog.openlibrary.org/2026/04/15/canada-reads-awards/">Canada Reads Awards: My Journey Championing Canadian Content on Open Library </a> - <em>15 de abril de 2026</em></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+ </div>
+
+  </main>
+
+
+
+
+<!--For analytics-->
+<div class="clearfix"></div>
+
+
+<footer>
+  <div id="footer-content" >
+    <div id="footer-links">
+      <div>
+        <h2>Open Library</h2>
+        <ul>
+          <li><a href="/about/vision">Visão</a></li>
+          <li><a href="/volunteer">Voluntariado</a></li>
+          <li><a href="/partner-with-us">Seja Nosso Parceiro</a></li>
+          <li><a href="https://archive.org/about/jobs.php" title="Empregos">Carreira profesional</a></li>
+          <li><a href="https://blog.openlibrary.org/">Blog</a></li>
+          <li><a href="https://archive.org/about/terms.php">Termos de serviço</a></li>
+          <li><a href="https://archive.org/donate/?platform=ol&origin=olwww-TopNavDonateButton">Doar</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Descobrir</h2>
+        <ul>
+          <li><a href="/" title="Ir para o início">Início</a></li>
+          <li><a href="/search" title="Explorar livros">Livros</a></li>
+          <li><a href="/search/authors" title="Explorar autores">Autores</a></li>
+          <li><a href="/subjects" title="Explorar temas">Assuntos</a></li>
+          <li><a href="/collections" title="Explorar coleções">Coleções</a></li>
+          <li><a href="/advancedsearch" title="Busca avançada">Busca avançada</a></li>
+          <li><a href="#top" title="Navegar para o topo dessa página">Volver ao topo</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Desenvolver</h2>
+        <ul>
+          <li><a href="/developers" title="Explorar o Centro de Desenvolvimento da Open Library">Central de desenvolvedor</a></li>
+          <li><a href="/developers/api" title="Explorar APIs da Open Library">Documentação da API</a></li>
+          <li><a href="/developers/dumps" title="Dados em massa da Open Library">Despejos de dados em massa</a></li>
+          <li><a href="https://docs.openlibrary.org/developers/backend/writing-bots.html" title="Escreva um bot">Bots de escrita</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Ajuda</h2>
+        <ul>
+          <li><a href="/help">Central de ajuda</a></li>
+          <li><a href="mailto:openlibrary@archive.org?subject=Support Case" title="Contact">Contact Us</a></li>
+          <li><a href="/help/faq/editing" title="Sugerir edições">Sugestões de edição</a></li>
+          <li><a href="/books/add" title="Adicionar um novo livro à Open Library">Adicionar um livro</a></li>
+          <li><a href="https://github.com/internetarchive/openlibrary/releases" title="Release Notes">Release Notes</a></li>
+        </ul>
+        <aside>
+          <a class="footer-icon" title="Bluesky" href="https://bsky.app/profile/openlibrary.org"><img src="/static/images/bsky.svg" alt="Open Library on Bluesky" loading="lazy"></a>
+          <a class="footer-icon" title="Twitter" href="https://twitter.com/OpenLibrary"><img src="/static/images/tweet.svg" alt="Open Library on Twitter" loading="lazy"></a>
+          <a class="footer-icon" title="GitHub" href="https://github.com/internetarchive/openlibrary"><img src="/static/images/github.svg" alt="Open Library on GitHub" loading="lazy"></a>
+        </aside>
+      </div>
+      <div>
+        <h2>Mudar idioma do site</h2>
+        
+<ul class="locale-options ">
+  <li><a href="#" lang="ar" data-lang-id="ar" title="Árabe">العربية (ar)</a></li> 
+  <li><a href="#" lang="cs" data-lang-id="cs" title="Checo">Čeština (cs)</a></li> 
+  <li><a href="#" lang="de" data-lang-id="de" title="Alemão">Deutsch (de)</a></li> 
+  <li><a href="#" lang="en" data-lang-id="en" title="Inglês">English (en)</a></li> 
+  <li><a href="#" lang="es" data-lang-id="es" title="Espanhol">Español (es)</a></li> 
+  <li><a href="#" lang="fr" data-lang-id="fr" title="Francês">Français (fr)</a></li> 
+  <li><a href="#" lang="hi" data-lang-id="hi" title="Hindi">हिंदी (hi)</a></li> 
+  <li><a href="#" lang="hr" data-lang-id="hr" title="Croata">Hrvatski (hr)</a></li> 
+  <li><a href="#" lang="it" data-lang-id="it" title="Italiano">Italiano (it)</a></li> 
+  <li><a href="#" lang="pt" data-lang-id="pt" title="Português">Português (pt)</a></li> 
+  <li><a href="#" lang="ro" data-lang-id="ro" title="Romanian">Română (ro)</a></li> 
+  <li><a href="#" lang="sc" data-lang-id="sc" title="Sardo">Sardu (sc)</a></li> 
+  <li><a href="#" lang="te" data-lang-id="te" title="Telugu">తెలుగు (te)</a></li> 
+  <li><a href="#" lang="uk" data-lang-id="uk" title="Ucraniano">Українська (uk)</a></li> 
+  <li><a href="#" lang="zh" data-lang-id="zh" title="Chinês">中文 (zh)</a></li> 
+  <li><a href="#" lang="tl" data-lang-id="tl" title="Filipino">Filipino (tl)</a></li> 
+</ul>
+
+      </div>
+    </div>
+    <hr>
+    <div id="footer-details">
+      <img id="archive-logo" src="/static/images/pantheon.png" alt="Logo da Open Library" loading="lazy">
+      <div id="legal-details" >
+        <span>Open Library é uma iniciativa da <a href="//archive.org/">Internet Archive</a>, uma organização sem fins lucrativos 501(c)(3), que constrói uma biblioteca digital de sites da Internet e outros artefatos culturais em formato digital. Outros <a href="//archive.org/projects/">projetos</a> incluem a <a href="//archive.org/web/">Wayback Machine</a>, <a href="//archive.org/">archive.org</a> e <a href="//archive-it.org">archive-it.org</a></span>
+      </div>
+      <div id="version-details">
+        <span class="version">versão <a href="https://github.com/internetarchive/openlibrary/commit/cc71ebd">cc71ebd</a></span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<script src="/cdn/archive.org/athena.js" type="text/javascript"></script>
+
+<script src="/static/build/js/all.js?v=d3e8b424398db7dc6f7d60dc31bd481b" type="text/javascript"></script>
+<script src="/static/build/lit-components/production/ol-components.js?v=48875cbc5bf53dafced92abaa727357e" type="module"></script>
+<div class="analytics-stats-time-calculator" data-time="7.968425750732422"></div>
+</body>
+</html>
+
